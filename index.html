@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chona Generoso's 50th Birthday Celebration | January 2, 2026</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Great Vibes, Cormorant Garamond, Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        blush: {
+                            cream: '#FFF8F6',
+                            petal: '#F7DCE0',
+                            soft: '#F2C1CB',
+                        },
+                        rose: {
+                            dusty: '#C97A8B',
+                            deep: '#9E5465',
+                        },
+                        rosewood: '#4F2B34',
+                        gold: {
+                            light: '#E8C97E',
+                            DEFAULT: '#D4AF37',
+                            dark: '#B38A2E',
+                        }
+                    },
+                    fontFamily: {
+                        script: ['"Great Vibes"', 'cursive', 'serif'],
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Montserrat"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* =========================================================
+           THEME: ELEGANT BLUSH PINK & METALLIC GOLD
+           ========================================================= */
+        :root {
+            --bg-cream: #FFF8F6;
+            --petal-light: #F7DCE0;
+            --petal-soft: #F2C1CB;
+            --dusty-rose: #C97A8B;
+            --rosewood: #4F2B34;
+            --gold: #D4AF37;
+            --gold-light: #E8C97E;
+            --gold-dark: #B38A2E;
+        }
+
+        body {
+            background:
+                radial-gradient(circle at 12% 18%, rgba(247, 220, 224, 0.72) 0%, transparent 45%),
+                radial-gradient(circle at 88% 82%, rgba(242, 193, 203, 0.55) 0%, transparent 45%),
+                linear-gradient(160deg, #FFF8F6 0%, #FCEEF0 52%, #FFF8F6 100%);
+            color: var(--rosewood);
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Metallic Gold Shimmer Text */
+        .gold-text {
+            background: linear-gradient(
+                115deg,
+                #B38A2E 0%,
+                #D4AF37 25%,
+                #E8C97E 48%,
+                #D4AF37 72%,
+                #9E771F 100%
+            );
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: goldShimmer 6s linear infinite;
+        }
+
+        @keyframes goldShimmer {
+            0% { background-position: 0% center; }
+            100% { background-position: 220% center; }
+        }
+
+        /* Gold-to-Rose Gradient Button */
+        .btn-gold-rose {
+            background: linear-gradient(135deg, #B38A2E 0%, #D4AF37 42%, #C97A8B 100%);
+            background-size: 200% 200%;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background-position 0.4s ease;
+        }
+
+        .btn-gold-rose:hover {
+            background-position: right center;
+            box-shadow: 0 10px 26px rgba(179, 138, 46, 0.34);
+            transform: translateY(-2px);
+        }
+
+        .btn-gold-rose:active {
+            transform: translateY(0);
+        }
+
+        /* Luxury Double-Bordered Card */
+        .luxury-card {
+            background: linear-gradient(180deg, rgba(255, 252, 250, 0.96) 0%, rgba(255, 245, 244, 0.95) 100%);
+            border: 1.5px solid rgba(212, 175, 55, 0.85);
+            box-shadow:
+                0 18px 46px rgba(79, 43, 52, 0.08),
+                0 4px 14px rgba(212, 175, 55, 0.14),
+                inset 0 0 0 6px #FFF8F6,
+                inset 0 0 0 7px rgba(212, 175, 55, 0.45);
+        }
+
+        /* Main Tall Arch Celebrant Frame */
+        .arch-frame {
+            border-radius: 9999px 9999px 22px 22px;
+            border: 2px solid var(--gold);
+            padding: 7px;
+            background: linear-gradient(180deg, #FFFDFB 0%, #FCEEF0 100%);
+            box-shadow:
+                0 16px 38px rgba(79, 43, 52, 0.12),
+                0 0 0 1px rgba(201, 122, 139, 0.28),
+                inset 0 0 18px rgba(201, 122, 139, 0.12);
+        }
+
+        .arch-frame-inner {
+            border-radius: 9999px 9999px 15px 15px;
+            border: 1px solid rgba(201, 122, 139, 0.5);
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Double-Layered Gold & Blush Gallery Mat Frame */
+        .gallery-mat {
+            position: relative;
+            background: #FFFDFB;
+            padding: 10px;
+            border-radius: 16px;
+            border: 1.5px solid rgba(212, 175, 55, 0.88);
+            box-shadow:
+                0 12px 28px rgba(79, 43, 52, 0.09),
+                0 2px 8px rgba(212, 175, 55, 0.12);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+        }
+
+        .gallery-mat:hover {
+            transform: translateY(-5px);
+            box-shadow:
+                0 20px 38px rgba(79, 43, 52, 0.14),
+                0 0 0 1px rgba(232, 201, 126, 0.8);
+        }
+
+        .gallery-mat-inner {
+            position: relative;
+            border-radius: 10px;
+            border: 1px solid rgba(201, 122, 139, 0.52);
+            overflow: hidden;
+            background: linear-gradient(145deg, #FFF8F6 0%, #F7DCE0 100%);
+        }
+
+        /* Delicate Gold Corner Ornaments for Gallery Mats */
+        .gallery-corner {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            pointer-events: none;
+            border-color: var(--gold);
+            z-index: 3;
+        }
+        .gallery-corner.tl { top: 4px; left: 4px; border-top: 1.5px solid; border-left: 1.5px solid; border-top-left-radius: 5px; }
+        .gallery-corner.tr { top: 4px; right: 4px; border-top: 1.5px solid; border-right: 1.5px solid; border-top-right-radius: 5px; }
+        .gallery-corner.bl { bottom: 4px; left: 4px; border-bottom: 1.5px solid; border-left: 1.5px solid; border-bottom-left-radius: 5px; }
+        .gallery-corner.br { bottom: 4px; right: 4px; border-bottom: 1.5px solid; border-right: 1.5px solid; border-bottom-right-radius: 5px; }
+
+        /* =========================================================
+           INTERACTIVE ENVELOPE INTRO SCREEN
+           ========================================================= */
+        #envelope-screen {
+            position: fixed;
+            inset: 0;
+            z-index: 50;
+            background:
+                radial-gradient(circle at 20% 25%, rgba(255, 248, 246, 0.9) 0%, transparent 50%),
+                radial-gradient(circle at 80% 75%, rgba(242, 193, 203, 0.72) 0%, transparent 55%),
+                linear-gradient(155deg, #FBECEF 0%, #F7DCE0 50%, #F2C1CB 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            transition: opacity 0.85s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.85s ease;
+        }
+
+        #envelope-screen.fade-out {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .envelope-wrapper {
+            position: relative;
+            width: min(90vw, 410px);
+            height: min(60vw, 270px);
+            perspective: 1200px;
+            cursor: pointer;
+            transition: transform 0.35s ease;
+        }
+
+        .envelope-wrapper:hover:not(.open) {
+            transform: translateY(-5px) scale(1.015);
+        }
+
+        .envelope-back {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(145deg, #F2C1CB, #E5A9B6);
+            border-radius: 14px;
+            box-shadow: 0 24px 55px rgba(79, 43, 52, 0.22), 0 0 0 1.5px rgba(212, 175, 55, 0.75);
+            overflow: hidden;
+        }
+
+        .envelope-card {
+            position: absolute;
+            left: 6%;
+            right: 6%;
+            bottom: 8%;
+            height: 82%;
+            background: #FFF8F6;
+            border: 1.5px solid #D4AF37;
+            border-radius: 10px;
+            box-shadow: 0 8px 24px rgba(79, 43, 52, 0.14);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            text-align: center;
+            z-index: 2;
+            transition: transform 0.9s cubic-bezier(0.34, 1.45, 0.64, 1) 0.3s;
+        }
+
+        .envelope-wrapper.open .envelope-card {
+            transform: translateY(-56%);
+            z-index: 4;
+        }
+
+        .envelope-front {
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            pointer-events: none;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .envelope-front::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, #FBECEF 0%, #F2C1CB 100%);
+            clip-path: polygon(0 0, 50% 54%, 0 100%);
+        }
+
+        .envelope-front::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(225deg, #FBECEF 0%, #F2C1CB 100%);
+            clip-path: polygon(100% 0, 50% 54%, 100% 100%);
+        }
+
+        .envelope-bottom-fold {
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            background: linear-gradient(0deg, #EAB1BE 0%, #F7DCE0 95%);
+            clip-path: polygon(0 100%, 50% 48%, 100% 100%);
+            border-radius: 0 0 14px 14px;
+            box-shadow: inset 0 2px 0 rgba(212, 175, 55, 0.55);
+            pointer-events: none;
+        }
+
+        .envelope-flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 58%;
+            background: linear-gradient(180deg, #FFF0F3 0%, #F2C1CB 100%);
+            clip-path: polygon(0 0, 100% 0, 50% 100%);
+            transform-origin: top center;
+            transition: transform 0.72s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 5;
+            filter: drop-shadow(0 6px 10px rgba(79, 43, 52, 0.16));
+        }
+
+        .envelope-wrapper.open .envelope-flap {
+            transform: rotateX(180deg);
+            z-index: 1;
+        }
+
+        /* Round Metallic Gold Wax Seal stamped with "50" */
+        .wax-seal {
+            position: absolute;
+            top: 52%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 84px;
+            height: 84px;
+            border-radius: 50%;
+            z-index: 6;
+            background: radial-gradient(circle at 30% 28%, #FFF4CC 0%, #E8C97E 30%, #D4AF37 64%, #9A731B 100%);
+            box-shadow:
+                0 8px 22px rgba(154, 115, 27, 0.45),
+                inset 0 2px 4px rgba(255, 255, 255, 0.75),
+                inset 0 -4px 8px rgba(102, 74, 10, 0.62);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.45s ease, opacity 0.4s ease;
+        }
+
+        .wax-seal::before {
+            content: '';
+            position: absolute;
+            inset: 6px;
+            border-radius: 50%;
+            border: 1.5px solid rgba(255, 244, 204, 0.75);
+        }
+
+        .envelope-wrapper.open .wax-seal {
+            transform: translate(-50%, -50%) scale(1.22);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        @keyframes softPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.48); }
+            50% { transform: scale(1.03); box-shadow: 0 0 0 12px rgba(212, 175, 55, 0); }
+        }
+        .pulse-btn {
+            animation: softPulse 2.4s infinite;
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Ambient & Confetti Canvases */
+        #bg-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+        #confetti-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 60;
+        }
+
+        /* Lightbox Fade */
+        #lightbox-modal {
+            transition: opacity 0.25s ease, visibility 0.25s ease;
+        }
+        #lightbox-modal.is-open {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+
+        /* Reduced Motion Safety */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-blush-soft selection:text-rosewood">
+
+    <!-- Ambient Floating Petals & Gold Sparkles Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Celebration Confetti Burst Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Floating Audio Play/Mute Toggle (Top-Right) -->
+    <button id="audio-toggle-btn" type="button" aria-label="Toggle birthday music"
+            class="fixed top-4 right-4 z-40 min-w-[44px] min-h-[44px] rounded-full bg-white/85 backdrop-blur-sm border border-gold/70 text-gold-dark shadow-md flex items-center justify-center hover:bg-blush-petal transition focus:outline-none focus:ring-2 focus:ring-gold">
+        <svg id="icon-sound-on" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
+        </svg>
+        <svg id="icon-sound-off" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2"/>
+        </svg>
+    </button>
+
+    <!-- =========================================================
+         OPENING INTERACTIVE ENVELOPE REVEAL
+         ========================================================= -->
+    <div id="envelope-screen" role="dialog" aria-label="Open Chona Generoso's 50th Birthday Invitation">
+        <div class="text-center mb-8">
+            <p class="uppercase tracking-[0.28em] text-[11px] sm:text-xs font-medium text-rose-deep mb-2">
+                A Golden Celebration
+            </p>
+            <h1 class="font-script text-4xl sm:text-5xl gold-text">
+                Chona Generoso
+            </h1>
+            <p class="font-serif italic text-sm sm:text-base text-rosewood/80 mt-1">
+                Turning 50 · Half a Century of Grace
+            </p>
+        </div>
+
+        <div id="envelope" class="envelope-wrapper" tabindex="0" role="button" aria-label="Tap wax seal to open invitation">
+            <div class="envelope-back"></div>
+
+            <!-- Inner Card Peek -->
+            <div class="envelope-card">
+                <p class="text-[10px] uppercase tracking-[0.24em] text-rose-dusty font-semibold">You're Invited</p>
+                <p class="font-script text-3xl sm:text-4xl gold-text my-1">Chona Generoso</p>
+                <p class="font-serif text-xs sm:text-sm text-rosewood">50th Birthday · January 2, 2026</p>
+            </div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-bottom-fold"></div>
+            <div class="envelope-flap"></div>
+
+            <!-- Gold Wax Seal Stamped "50" -->
+            <div class="wax-seal">
+                <span class="font-serif font-bold text-2xl leading-none text-[#FFFDF5] drop-shadow-sm">50</span>
+                <span class="font-script text-[11px] leading-none text-[#FFF8DC] mt-0.5 tracking-wide">Chona</span>
+            </div>
+        </div>
+
+        <button id="open-envelope-btn" type="button"
+                class="mt-10 min-h-[46px] px-8 py-3 rounded-full btn-gold-rose text-white text-xs sm:text-sm font-medium tracking-[0.18em] uppercase shadow-lg pulse-btn focus:outline-none focus:ring-2 focus:ring-gold">
+            Tap Seal to Open
+        </button>
+    </div>
+
+    <!-- =========================================================
+         MAIN INVITATION CONTENT
+         ========================================================= -->
+    <main id="main-content" class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-16 space-y-12 sm:space-y-16 opacity-0 transition-opacity duration-1000">
+
+        <!-- =====================================================
+             1. HERO & MAIN CELEBRANT PHOTO
+             ===================================================== -->
+        <section class="luxury-card rounded-3xl px-6 py-10 sm:px-12 sm:py-14 text-center relative overflow-hidden reveal">
+            <!-- Delicate Gold Corner Flourishes -->
+            <svg class="absolute top-3 left-3 w-14 h-14 sm:w-20 sm:h-20 text-gold/60 pointer-events-none" viewBox="0 0 100 100" fill="none">
+                <path d="M12 88 C12 42, 42 12, 88 12" stroke="currentColor" stroke-width="1.4"/>
+                <circle cx="26" cy="26" r="3.5" fill="#F2C1CB" stroke="currentColor" stroke-width="1"/>
+            </svg>
+            <svg class="absolute top-3 right-3 w-14 h-14 sm:w-20 sm:h-20 text-gold/60 pointer-events-none scale-x-[-1]" viewBox="0 0 100 100" fill="none">
+                <path d="M12 88 C12 42, 42 12, 88 12" stroke="currentColor" stroke-width="1.4"/>
+                <circle cx="26" cy="26" r="3.5" fill="#F2C1CB" stroke="currentColor" stroke-width="1"/>
+            </svg>
+            <svg class="absolute bottom-3 left-3 w-14 h-14 sm:w-20 sm:h-20 text-gold/60 pointer-events-none scale-y-[-1]" viewBox="0 0 100 100" fill="none">
+                <path d="M12 88 C12 42, 42 12, 88 12" stroke="currentColor" stroke-width="1.4"/>
+                <circle cx="26" cy="26" r="3.5" fill="#F2C1CB" stroke="currentColor" stroke-width="1"/>
+            </svg>
+            <svg class="absolute bottom-3 right-3 w-14 h-14 sm:w-20 sm:h-20 text-gold/60 pointer-events-none scale-[-1]" viewBox="0 0 100 100" fill="none">
+                <path d="M12 88 C12 42, 42 12, 88 12" stroke="currentColor" stroke-width="1.4"/>
+                <circle cx="26" cy="26" r="3.5" fill="#F2C1CB" stroke="currentColor" stroke-width="1"/>
+            </svg>
+
+            <p class="uppercase tracking-[0.28em] text-[11px] sm:text-xs font-semibold text-rose-dusty mb-3">
+                A Golden Celebration
+            </p>
+
+            <h1 class="font-script text-6xl sm:text-7xl md:text-8xl gold-text leading-tight py-1">
+                Chona Generoso
+            </h1>
+
+            <!-- Ornate Gold "50" Milestone Badge -->
+            <div class="inline-flex flex-col items-center justify-center my-4">
+                <div class="inline-flex items-center gap-2.5 px-5 py-1.5 rounded-full bg-blush-cream border border-gold/80 shadow-sm">
+                    <svg class="w-4 h-4 text-gold-dark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2L14.5 9L22 12L14.5 15L12 22L9.5 15L2 12L9.5 9L12 2Z"/>
+                    </svg>
+                    <span class="font-serif font-bold text-2xl leading-none gold-text">50</span>
+                    <span class="h-3.5 w-[1px] bg-gold/50"></span>
+                    <span class="text-[11px] sm:text-xs uppercase tracking-[0.16em] font-medium text-rosewood">
+                        Turning 50 · Half a Century of Grace
+                    </span>
+                </div>
+            </div>
+
+            <!-- Sweet Tagline -->
+            <p class="font-serif italic text-lg sm:text-xl text-rosewood/90 max-w-xl mx-auto leading-relaxed mt-2 mb-8">
+                "For a nurse with a heart of gold — celebrating fifty years of love, kindness, and gentle care."
+            </p>
+
+            <!-- Main Celebrant Tall Arch Portrait Frame -->
+            <div class="flex justify-center">
+                <div class="w-56 sm:w-64 md:w-72 arch-frame relative group">
+                    <div id="main-photo-container" class="arch-frame-inner aspect-[3/4] w-full bg-blush-petal/50 cursor-pointer flex items-center justify-center" role="button" tabindex="0" aria-label="Main portrait of Chona Generoso">
+                        <img id="main-photo-img" src="" alt="Chona Generoso" class="hidden w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+
+                        <!-- Graceful Placeholder (shown when src is empty) -->
+                        <div id="main-photo-placeholder" class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-blush-cream via-blush-petal/60 to-blush-soft/45">
+                            <div class="w-16 h-16 rounded-full bg-white/85 border border-gold/70 flex items-center justify-center text-gold-dark shadow-sm mb-3">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/>
+                                </svg>
+                            </div>
+                            <p class="font-serif text-base font-semibold text-rosewood">Chona Generoso</p>
+                            <p class="text-[11px] uppercase tracking-[0.14em] text-rose-deep mt-1">Tap to add main photo</p>
+                        </div>
+
+                        <!-- Subtle Corner Edit Button (only visible after local upload) -->
+                        <button id="main-photo-edit-btn" type="button" aria-label="Change main photo"
+                                class="hidden absolute bottom-3 right-3 z-10 min-w-[38px] min-h-[38px] rounded-full bg-white/90 border border-gold/70 text-rosewood shadow-md flex items-center justify-center hover:bg-blush-petal transition">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <input id="main-photo-input" type="file" accept="image/*" class="hidden" aria-label="Upload main photo of Chona Generoso" />
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             2. SHORT SWEET TRIBUTE (NURSE / CARING THEME)
+             ===================================================== -->
+        <section class="max-w-2xl mx-auto px-4 text-center reveal">
+            <!-- Heartbeat / EKG Pulse Line Flowing into a Heart -->
+            <div class="flex items-center justify-center mb-5" aria-hidden="true">
+                <svg class="w-64 sm:w-80 h-8 text-gold" viewBox="0 0 320 32" fill="none">
+                    <path d="M4 16 H92 L102 6 L112 26 L122 10 L130 16 H152" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M160 22 C160 22 150 15.8 150 10.5 C150 7.5 152.5 5.5 155.3 5.5 C157.3 5.5 159.1 6.7 160 8.5 C160.9 6.7 162.7 5.5 164.7 5.5 C167.5 5.5 170 7.5 170 10.5 C170 15.8 160 22 160 22 Z" fill="#C97A8B" stroke="#D4AF37" stroke-width="1"/>
+                    <path d="M168 16 H190 L198 10 L208 26 L218 6 L228 16 H316" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+
+            <p class="font-serif text-xl sm:text-2xl leading-relaxed text-rosewood">
+                With quiet strength, gentle hands, and a truly caring spirit, Chona has spent years bringing comfort and healing to everyone around her—both as a devoted nurse and a deeply loved friend and family member. Please join us for a joyful golden morning as we celebrate her wonderful 50th year!
+            </p>
+        </section>
+
+        <!-- =====================================================
+             3. EVENT DETAILS (SINGLE CLEAN GOLD-BORDERED CARD)
+             ===================================================== -->
+        <section class="luxury-card rounded-3xl px-6 py-9 sm:px-12 sm:py-12 reveal">
+            <div class="text-center mb-7">
+                <p class="uppercase tracking-[0.26em] text-[11px] font-semibold text-rose-dusty mb-1">Celebration Details</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-rosewood">Join Us This Morning</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-4 text-center sm:divide-x divide-gold/35 pb-7 border-b border-gold/30">
+                <div class="px-3">
+                    <div class="w-10 h-10 mx-auto rounded-full bg-blush-petal/70 border border-gold/60 flex items-center justify-center text-gold-dark mb-2.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+                        </svg>
+                    </div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-rose-dusty font-semibold">Date</p>
+                    <p class="font-serif text-xl sm:text-2xl font-semibold text-rosewood mt-1">Friday, January 2, 2026</p>
+                </div>
+
+                <div class="px-3">
+                    <div class="w-10 h-10 mx-auto rounded-full bg-blush-petal/70 border border-gold/60 flex items-center justify-center text-gold-dark mb-2.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-rose-dusty font-semibold">Time</p>
+                    <p class="font-serif text-xl sm:text-2xl font-semibold text-rosewood mt-1">10:00 AM – 12:00 PM</p>
+                    <p class="text-xs text-rose-deep mt-0.5">Morning Celebration</p>
+                </div>
+
+                <div class="px-3">
+                    <div class="w-10 h-10 mx-auto rounded-full bg-blush-petal/70 border border-gold/60 flex items-center justify-center text-gold-dark mb-2.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                        </svg>
+                    </div>
+                    <p class="text-[11px] uppercase tracking-[0.2em] text-rose-dusty font-semibold">Venue</p>
+                    <p class="font-serif text-xl sm:text-2xl font-semibold text-rosewood mt-1">Jollibee Pacific Mall</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-7 text-center sm:text-left">
+                <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+                    <div class="w-9 h-9 shrink-0 rounded-full bg-blush-cream border border-gold/60 flex items-center justify-center text-gold-dark">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-[11px] uppercase tracking-[0.2em] text-rose-dusty font-semibold mb-1">Food &amp; Hospitality</p>
+                        <p class="font-serif text-lg text-rosewood/90 leading-snug">
+                            Food and party service will be provided by Jollibee — simply bring your smiles and warm company.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center sm:items-start gap-3">
+                    <div class="w-9 h-9 shrink-0 rounded-full bg-blush-cream border border-gold/60 flex items-center justify-center text-gold-dark">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-[11px] uppercase tracking-[0.2em] text-rose-dusty font-semibold mb-1">Attire</p>
+                        <p class="font-serif text-lg text-rosewood/90 leading-snug">
+                            Casual — any colors, no theme. Come comfortable and ready to celebrate!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             4. CELEBRANT PHOTO GALLERY (5 BORDERED IMAGES)
+             Desktop: centered top row of 3, bottom row of 2
+             Mobile: 2-column grid, 5th photo centered below
+             ===================================================== -->
+        <section class="reveal">
+            <div class="text-center mb-8">
+                <h2 class="font-script text-5xl sm:text-6xl gold-text">Cherished Moments</h2>
+                <p class="font-serif italic text-base sm:text-lg text-rosewood/80 mt-1">
+                    Fifty years of smiles, warmth, and love.
+                </p>
+                <div class="flex items-center justify-center mt-4" aria-hidden="true">
+                    <svg class="w-48 h-6 text-gold" viewBox="0 0 200 24" fill="none">
+                        <path d="M4 12 H66 L74 5 L82 19 L90 12 H96" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M100 16 C100 16 93 11.8 93 8.2 C93 6.2 94.6 4.8 96.5 4.8 C97.9 4.8 99.3 5.7 100 7 C100.7 5.7 102.1 4.8 103.5 4.8 C105.4 4.8 107 6.2 107 8.2 C107 11.8 100 16 100 16 Z" fill="#C97A8B" stroke="#D4AF37" stroke-width="0.9"/>
+                        <path d="M104 12 H110 L118 5 L126 19 L134 12 H196" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Flex wrapper dynamically populated with 5 framed slots -->
+            <div id="gallery-grid" class="flex flex-wrap justify-center gap-4 sm:gap-6"></div>
+        </section>
+
+        <!-- =====================================================
+             5. ONE-TAP PRE-FILLED SMS RSVP CARD
+             ===================================================== -->
+        <section class="luxury-card rounded-3xl px-6 py-9 sm:px-12 sm:py-12 max-w-2xl mx-auto reveal">
+            <div class="text-center mb-7">
+                <p class="uppercase tracking-[0.26em] text-[11px] font-semibold text-rose-dusty mb-1">Kindly Respond</p>
+                <h2 class="font-script text-5xl sm:text-6xl gold-text">RSVP</h2>
+                <p class="font-serif text-base sm:text-lg text-rosewood/85 mt-2 max-w-md mx-auto leading-relaxed">
+                    We would love to celebrate with you. Tap below to send your confirmation straight to our mobile number.
+                </p>
+            </div>
+
+            <form id="rsvp-form" class="space-y-5" novalidate>
+                <!-- Number of Attendees Stepper -->
+                <div>
+                    <label for="rsvp-count" class="block text-[11px] uppercase tracking-[0.2em] font-semibold text-rose-dusty mb-2">
+                        Number of Attendees
+                    </label>
+                    <div class="inline-flex items-center rounded-full border border-gold/70 bg-white overflow-hidden shadow-sm">
+                        <button type="button" id="count-dec" aria-label="Decrease attendees"
+                                class="min-w-[46px] min-h-[46px] flex items-center justify-center text-rosewood hover:bg-blush-petal/70 transition text-lg font-medium">
+                            −
+                        </button>
+                        <input id="rsvp-count" type="number" min="1" max="20" value="1"
+                               class="w-16 text-center font-serif text-xl font-semibold text-rosewood focus:outline-none bg-transparent [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none" />
+                        <button type="button" id="count-inc" aria-label="Increase attendees"
+                                class="min-w-[46px] min-h-[46px] flex items-center justify-center text-rosewood hover:bg-blush-petal/70 transition text-lg font-medium">
+                            +
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Name(s) of Attendees -->
+                <div>
+                    <label for="rsvp-names" class="block text-[11px] uppercase tracking-[0.2em] font-semibold text-rose-dusty mb-2">
+                        Name(s) of Attendees
+                    </label>
+                    <input id="rsvp-names" type="text" required
+                           placeholder="e.g., Maria Santos, Juan Santos"
+                           class="w-full min-h-[48px] px-4 py-3 rounded-xl border border-gold/65 bg-white text-rosewood placeholder:text-rosewood/40 focus:outline-none focus:ring-2 focus:ring-gold/60 focus:border-gold transition text-sm sm:text-base" />
+                    <p id="rsvp-error" class="hidden text-xs text-rose-deep font-medium mt-2">
+                        Please enter the name(s) of the attendees so we can prepare your confirmation message.
+                    </p>
+                </div>
+
+                <!-- Live SMS Preview Box -->
+                <div class="rounded-2xl bg-blush-petal/40 border border-dashed border-gold/80 p-4 sm:p-5">
+                    <div class="flex items-center justify-between text-[11px] uppercase tracking-[0.18em] font-semibold text-rose-dusty mb-2">
+                        <span>SMS Preview</span>
+                        <span>To: 09684256194</span>
+                    </div>
+                    <p id="sms-preview-text" class="font-serif italic text-base sm:text-lg text-rosewood leading-relaxed break-words">
+                        I'm attending Chona's birthday on January 2, 2026, we are 1 - (name of attendees)
+                    </p>
+                </div>
+
+                <!-- Primary CTA Button -->
+                <button type="submit"
+                        class="w-full min-h-[52px] rounded-full btn-gold-rose text-white text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] shadow-md flex items-center justify-center gap-2.5 focus:outline-none focus:ring-2 focus:ring-gold">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 9.75a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375m-13.5 3.01c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.184-4.183a1.14 1.14 0 01.778-.332 48.294 48.294 0 005.83-.498c1.585-.233 2.708-1.626 2.708-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/>
+                    </svg>
+                    Send RSVP via SMS
+                </button>
+
+                <!-- Inline Confirmation Note -->
+                <p id="rsvp-confirm-note" class="hidden text-center font-serif italic text-base text-rose-deep bg-blush-cream border border-gold/45 rounded-xl px-4 py-3">
+                    Opening your Messages app — just tap Send to confirm with 09684256194.
+                </p>
+            </form>
+        </section>
+
+        <!-- =====================================================
+             6. SWEET FOOTER
+             ===================================================== -->
+        <footer class="text-center pt-4 pb-12 space-y-4 reveal">
+            <div class="flex items-center justify-center" aria-hidden="true">
+                <svg class="w-48 h-6 text-gold" viewBox="0 0 200 24" fill="none">
+                    <path d="M4 12 H66 L74 5 L82 19 L90 12 H96" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M100 16 C100 16 93 11.8 93 8.2 C93 6.2 94.6 4.8 96.5 4.8 C97.9 4.8 99.3 5.7 100 7 C100.7 5.7 102.1 4.8 103.5 4.8 C105.4 4.8 107 6.2 107 8.2 C107 11.8 100 16 100 16 Z" fill="#C97A8B" stroke="#D4AF37" stroke-width="0.9"/>
+                    <path d="M104 12 H110 L118 5 L126 19 L134 12 H196" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+
+            <p class="font-serif text-base sm:text-lg text-rosewood/85">
+                With love &amp; gratitude — Celebrating Chona Generoso's 50th Birthday · January 2, 2026
+            </p>
+
+            <div>
+                <button id="replay-envelope-btn" type="button"
+                        class="inline-flex items-center gap-2 min-h-[44px] px-5 py-2 rounded-full border border-gold/60 bg-white/80 hover:bg-blush-petal text-xs uppercase tracking-[0.18em] text-rosewood transition">
+                    <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                    Replay Envelope
+                </button>
+            </div>
+        </footer>
+    </main>
+
+    <!-- =========================================================
+         LIGHTBOX MODAL (VIEW FULL-SIZE PHOTOS)
+         ========================================================= -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 bg-rosewood/85 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 invisible pointer-events-none" role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <button id="lightbox-close" type="button" aria-label="Close photo viewer"
+                class="absolute top-4 right-4 min-w-[44px] min-h-[44px] rounded-full bg-white/90 text-rosewood hover:bg-blush-petal flex items-center justify-center shadow-lg transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+        </button>
+
+        <button id="lightbox-prev" type="button" aria-label="Previous photo"
+                class="absolute left-3 sm:left-6 min-w-[44px] min-h-[44px] rounded-full bg-white/90 text-rosewood hover:bg-blush-petal flex items-center justify-center shadow-lg transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+            </svg>
+        </button>
+
+        <div class="max-w-3xl w-full flex flex-col items-center">
+            <div class="bg-[#FFFDFB] p-2.5 sm:p-3 rounded-2xl border-2 border-gold shadow-2xl">
+                <img id="lightbox-img" src="" alt="" class="max-h-[72vh] w-auto max-w-full rounded-xl object-contain" />
+            </div>
+            <p id="lightbox-caption" class="font-serif italic text-lg sm:text-xl text-blush-cream mt-4 text-center"></p>
+        </div>
+
+        <button id="lightbox-next" type="button" aria-label="Next photo"
+                class="absolute right-3 sm:right-6 min-w-[44px] min-h-[44px] rounded-full bg-white/90 text-rosewood hover:bg-blush-petal flex items-center justify-center shadow-lg transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+            </svg>
+        </button>
+    </div>
+
+    <script>
+        /* =========================================================
+           EASY PHOTO CONFIGURATION
+           Paste your 6 real image URLs or local filenames right here:
+           - main: primary portrait inside the tall arch frame
+           - gallery: 5 bordered gallery photos with sweet captions
+           If left empty (""), guests/you can tap a frame to preview
+           a photo locally via FileReader.
+           ========================================================= */
+        const PHOTOS = {
+            main: "/Users/lstnthn/Documents/Chona/photos/4.jpg",
+            gallery: [
+                { src: "/Users/lstnthn/Documents/Chona/photos/1.jpg", caption: "A Caring Heart" },
+                { src: "/Users/lstnthn/Documents/Chona/photos/2.jpg", caption: "Radiant Smile" },
+                { src: "/Users/lstnthn/Documents/Chona/photos/3.jpg", caption: "Gentle Grace" },
+                { src: "/Users/lstnthn/Documents/Chona/photos/5.jpg", caption: "Treasured Days" },
+                { src: "/Users/lstnthn/Documents/Chona/photos/6.jpg", caption: "Fabulous at 50" }
+            ]
+        };
+
+        const RSVP_MOBILE = "09684256194";
+
+        document.addEventListener('DOMContentLoaded', () => {
+            /* ---------------------------------------------------------
+               1. WEB AUDIO API: GENTLE MUSIC-BOX "HAPPY BIRTHDAY"
+               --------------------------------------------------------- */
+            let audioCtx = null;
+            let isMusicPlaying = false;
+            let musicTimer = null;
+            let noteIdx = 0;
+
+            const melody = [
+                { freq: 392.00, dur: 0.45 }, { freq: 392.00, dur: 0.25 },
+                { freq: 440.00, dur: 0.70 }, { freq: 392.00, dur: 0.70 },
+                { freq: 523.25, dur: 0.70 }, { freq: 493.88, dur: 1.30 },
+                { freq: 392.00, dur: 0.45 }, { freq: 392.00, dur: 0.25 },
+                { freq: 440.00, dur: 0.70 }, { freq: 392.00, dur: 0.70 },
+                { freq: 587.33, dur: 0.70 }, { freq: 523.25, dur: 1.30 },
+                { freq: 392.00, dur: 0.45 }, { freq: 392.00, dur: 0.25 },
+                { freq: 783.99, dur: 0.70 }, { freq: 659.25, dur: 0.70 },
+                { freq: 523.25, dur: 0.70 }, { freq: 493.88, dur: 0.70 },
+                { freq: 440.00, dur: 1.20 }, { freq: 698.46, dur: 0.45 },
+                { freq: 698.46, dur: 0.25 }, { freq: 659.25, dur: 0.70 },
+                { freq: 523.25, dur: 0.70 }, { freq: 587.33, dur: 0.70 },
+                { freq: 523.25, dur: 1.60 }
+            ];
+
+            function playChime(freq) {
+                try {
+                    if (!audioCtx) {
+                        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                        audioCtx = new AudioCtx();
+                    }
+                    if (audioCtx.state === 'suspended') audioCtx.resume();
+                    const now = audioCtx.currentTime;
+                    const osc = audioCtx.createOscillator();
+                    const shimmer = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    const shimmerGain = audioCtx.createGain();
+
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(freq, now);
+                    shimmer.type = 'triangle';
+                    shimmer.frequency.setValueAtTime(freq * 2, now);
+
+                    shimmerGain.gain.setValueAtTime(0.025, now);
+                    shimmerGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.75);
+
+                    gain.gain.setValueAtTime(0.001, now);
+                    gain.gain.linearRampToValueAtTime(0.10, now + 0.02);
+                    gain.gain.exponentialRampToValueAtTime(0.0008, now + 1.35);
+
+                    osc.connect(gain);
+                    shimmer.connect(shimmerGain);
+                    shimmerGain.connect(gain);
+                    gain.connect(audioCtx.destination);
+
+                    osc.start(now);
+                    shimmer.start(now);
+                    osc.stop(now + 1.45);
+                    shimmer.stop(now + 1.45);
+                } catch (e) { /* Ignore blocked autoplay */ }
+            }
+
+            function scheduleNote() {
+                if (!isMusicPlaying) return;
+                const note = melody[noteIdx];
+                playChime(note.freq);
+                noteIdx = (noteIdx + 1) % melody.length;
+                musicTimer = setTimeout(scheduleNote, note.dur * 640);
+            }
+
+            const audioBtn = document.getElementById('audio-toggle-btn');
+            const iconOn = document.getElementById('icon-sound-on');
+            const iconOff = document.getElementById('icon-sound-off');
+
+            function updateAudioUI() {
+                iconOn.classList.toggle('hidden', !isMusicPlaying);
+                iconOff.classList.toggle('hidden', isMusicPlaying);
+            }
+
+            function startMusic() {
+                if (isMusicPlaying) return;
+                isMusicPlaying = true;
+                updateAudioUI();
+                scheduleNote();
+            }
+
+            function stopMusic() {
+                isMusicPlaying = false;
+                clearTimeout(musicTimer);
+                updateAudioUI();
+            }
+
+            audioBtn.addEventListener('click', () => (isMusicPlaying ? stopMusic() : startMusic()));
+
+            /* ---------------------------------------------------------
+               2. AMBIENT FALLING PETALS & GOLD SPARKLES CANVAS
+               --------------------------------------------------------- */
+            const bgCanvas = document.getElementById('bg-canvas');
+            const bgCtx = bgCanvas.getContext('2d');
+            const confettiCanvas = document.getElementById('confetti-canvas');
+            const confettiCtx = confettiCanvas.getContext('2d');
+            let bgParticles = [];
+            let confettiPieces = [];
+            let confettiRunning = false;
+            const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            function resizeCanvases() {
+                bgCanvas.width = window.innerWidth;
+                bgCanvas.height = window.innerHeight;
+                confettiCanvas.width = window.innerWidth;
+                confettiCanvas.height = window.innerHeight;
+            }
+
+            function initBgParticles() {
+                bgParticles = [];
+                if (prefersReduced) return;
+                const count = Math.min(38, Math.floor(window.innerWidth / 28));
+                for (let i = 0; i < count; i++) {
+                    const isPetal = Math.random() > 0.45;
+                    bgParticles.push({
+                        x: Math.random() * bgCanvas.width,
+                        y: Math.random() * bgCanvas.height,
+                        size: isPetal ? Math.random() * 6 + 4.5 : Math.random() * 2.4 + 1.1,
+                        vy: Math.random() * 0.42 + 0.16,
+                        vx: (Math.random() - 0.5) * 0.35,
+                        angle: Math.random() * Math.PI * 2,
+                        spin: (Math.random() - 0.5) * 0.018,
+                        alpha: Math.random() * 0.45 + 0.22,
+                        isPetal
+                    });
+                }
+            }
+
+            function animateBg() {
+                if (prefersReduced) return;
+                bgCtx.clearRect(0, 0, bgCanvas.width, bgCanvas.height);
+                for (const p of bgParticles) {
+                    p.y += p.vy;
+                    p.x += p.vx + Math.sin(p.angle) * 0.2;
+                    p.angle += p.spin;
+                    if (p.y > bgCanvas.height + 20) {
+                        p.y = -20;
+                        p.x = Math.random() * bgCanvas.width;
+                    }
+                    bgCtx.save();
+                    bgCtx.translate(p.x, p.y);
+                    bgCtx.rotate(p.angle);
+                    bgCtx.globalAlpha = p.alpha;
+                    bgCtx.fillStyle = p.isPetal ? '#F2C1CB' : '#D4AF37';
+                    bgCtx.beginPath();
+                    if (p.isPetal) {
+                        bgCtx.ellipse(0, 0, p.size, p.size * 0.55, 0, 0, Math.PI * 2);
+                    } else {
+                        bgCtx.arc(0, 0, p.size, 0, Math.PI * 2);
+                    }
+                    bgCtx.fill();
+                    bgCtx.restore();
+                }
+                requestAnimationFrame(animateBg);
+            }
+
+            function launchConfetti(count = 85) {
+                if (prefersReduced) return;
+                const colors = ['#D4AF37', '#E8C97E', '#F2C1CB', '#C97A8B', '#FFF8F6'];
+                const cx = window.innerWidth / 2;
+                const cy = window.innerHeight * 0.45;
+                for (let i = 0; i < count; i++) {
+                    const ang = Math.random() * Math.PI * 2;
+                    const spd = Math.random() * 9 + 3.5;
+                    confettiPieces.push({
+                        x: cx, y: cy,
+                        vx: Math.cos(ang) * spd,
+                        vy: Math.sin(ang) * spd - 4.5,
+                        w: Math.random() * 7 + 4,
+                        color: colors[i % colors.length],
+                        rot: Math.random() * 360,
+                        rs: (Math.random() - 0.5) * 11,
+                        life: 1
+                    });
+                }
+                if (!confettiRunning) {
+                    confettiRunning = true;
+                    animateConfetti();
+                }
+            }
+
+            function animateConfetti() {
+                confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+                for (let i = confettiPieces.length - 1; i >= 0; i--) {
+                    const c = confettiPieces[i];
+                    c.x += c.vx;
+                    c.y += c.vy;
+                    c.vy += 0.2;
+                    c.vx *= 0.985;
+                    c.rot += c.rs;
+                    c.life -= 0.012;
+                    if (c.life <= 0 || c.y > confettiCanvas.height + 30) {
+                        confettiPieces.splice(i, 1);
+                        continue;
+                    }
+                    confettiCtx.save();
+                    confettiCtx.translate(c.x, c.y);
+                    confettiCtx.rotate((c.rot * Math.PI) / 180);
+                    confettiCtx.globalAlpha = Math.max(0, c.life);
+                    confettiCtx.fillStyle = c.color;
+                    confettiCtx.fillRect(-c.w / 2, -c.w * 0.3, c.w, c.w * 0.6);
+                    confettiCtx.restore();
+                }
+                if (confettiPieces.length > 0) {
+                    requestAnimationFrame(animateConfetti);
+                } else {
+                    confettiRunning = false;
+                }
+            }
+
+            resizeCanvases();
+            initBgParticles();
+            animateBg();
+            window.addEventListener('resize', () => { resizeCanvases(); initBgParticles(); });
+
+            /* ---------------------------------------------------------
+               3. ENVELOPE OPEN & REPLAY
+               --------------------------------------------------------- */
+            const envelopeScreen = document.getElementById('envelope-screen');
+            const envelopeEl = document.getElementById('envelope');
+            const openBtn = document.getElementById('open-envelope-btn');
+            const mainContent = document.getElementById('main-content');
+            const replayBtn = document.getElementById('replay-envelope-btn');
+
+            function openEnvelope() {
+                if (envelopeEl.classList.contains('open')) return;
+                envelopeEl.classList.add('open');
+                openBtn.style.opacity = '0';
+                openBtn.style.pointerEvents = 'none';
+                setTimeout(() => {
+                    launchConfetti(95);
+                    startMusic();
+                }, 320);
+                setTimeout(() => {
+                    envelopeScreen.classList.add('fade-out');
+                    mainContent.classList.remove('opacity-0');
+                    window.scrollTo({ top: 0, behavior: 'instant' });
+                }, 1250);
+            }
+
+            envelopeEl.addEventListener('click', openEnvelope);
+            openBtn.addEventListener('click', openEnvelope);
+            envelopeEl.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openEnvelope(); }
+            });
+            replayBtn.addEventListener('click', () => {
+                envelopeEl.classList.remove('open');
+                openBtn.style.opacity = '1';
+                openBtn.style.pointerEvents = 'auto';
+                envelopeScreen.classList.remove('fade-out');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            /* ---------------------------------------------------------
+               4. SCROLL REVEAL OBSERVER
+               --------------------------------------------------------- */
+            const revealEls = document.querySelectorAll('.reveal');
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            revealEls.forEach((el) => io.observe(el));
+
+            /* ---------------------------------------------------------
+               5. PHOTOS: MAIN ARCH, 5-PHOTO GALLERY & LIGHTBOX
+               --------------------------------------------------------- */
+            const loadedPhotos = [
+                { src: PHOTOS.main || "", caption: "Chona Generoso · Fabulous at 50" },
+                ...PHOTOS.gallery.map((g) => ({ src: g.src || "", caption: g.caption }))
+            ];
+
+            // Lightbox Controls
+            const lightbox = document.getElementById('lightbox-modal');
+            const lbImg = document.getElementById('lightbox-img');
+            const lbCaption = document.getElementById('lightbox-caption');
+            const lbClose = document.getElementById('lightbox-close');
+            const lbPrev = document.getElementById('lightbox-prev');
+            const lbNext = document.getElementById('lightbox-next');
+            let currentLbIndex = 0;
+
+            function getAvailableIndices() {
+                return loadedPhotos.map((p, idx) => (p.src ? idx : -1)).filter((idx) => idx !== -1);
+            }
+
+            function openLightbox(photoIndex) {
+                if (!loadedPhotos[photoIndex] || !loadedPhotos[photoIndex].src) return;
+                currentLbIndex = photoIndex;
+                lbImg.src = loadedPhotos[photoIndex].src;
+                lbImg.alt = loadedPhotos[photoIndex].caption;
+                lbCaption.textContent = loadedPhotos[photoIndex].caption;
+                const avail = getAvailableIndices();
+                const showNav = avail.length > 1;
+                lbPrev.classList.toggle('hidden', !showNav);
+                lbNext.classList.toggle('hidden', !showNav);
+                lightbox.classList.add('is-open');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeLightbox() {
+                lightbox.classList.remove('is-open');
+                document.body.style.overflow = '';
+            }
+
+            function stepLightbox(dir) {
+                const avail = getAvailableIndices();
+                if (avail.length < 2) return;
+                const pos = avail.indexOf(currentLbIndex);
+                const nextPos = (pos + dir + avail.length) % avail.length;
+                openLightbox(avail[nextPos]);
+            }
+
+            lbClose.addEventListener('click', closeLightbox);
+            lbPrev.addEventListener('click', () => stepLightbox(-1));
+            lbNext.addEventListener('click', () => stepLightbox(1));
+            lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+            document.addEventListener('keydown', (e) => {
+                if (!lightbox.classList.contains('is-open')) return;
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') stepLightbox(-1);
+                if (e.key === 'ArrowRight') stepLightbox(1);
+            });
+
+            // Main Arch Photo Slot
+            const mainContainer = document.getElementById('main-photo-container');
+            const mainImg = document.getElementById('main-photo-img');
+            const mainPlaceholder = document.getElementById('main-photo-placeholder');
+            const mainEditBtn = document.getElementById('main-photo-edit-btn');
+            const mainInput = document.getElementById('main-photo-input');
+
+            function renderMainPhoto(src, isLocalUpload) {
+                loadedPhotos[0].src = src;
+                mainImg.src = src;
+                mainImg.classList.remove('hidden');
+                mainPlaceholder.classList.add('hidden');
+                mainEditBtn.classList.toggle('hidden', !isLocalUpload);
+            }
+
+            if (PHOTOS.main) {
+                renderMainPhoto(PHOTOS.main, false);
+            }
+
+            mainContainer.addEventListener('click', (e) => {
+                if (e.target.closest('#main-photo-edit-btn')) return;
+                if (loadedPhotos[0].src) {
+                    openLightbox(0);
+                } else {
+                    mainInput.click();
+                }
+            });
+
+            mainEditBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                mainInput.click();
+            });
+
+            mainInput.addEventListener('change', (e) => {
+                const file = e.target.files && e.target.files[0];
+                if (!file) return;
+                const reader = new FileReader();
+                reader.onload = (ev) => renderMainPhoto(ev.target.result, true);
+                reader.readAsDataURL(file);
+            });
+
+            // 5-Photo Bordered Gallery Grid
+            const galleryGrid = document.getElementById('gallery-grid');
+
+            PHOTOS.gallery.forEach((item, idx) => {
+                const photoIndex = idx + 1;
+                const wrapper = document.createElement('div');
+                // Desktop: centered 3 on top row, 2 on bottom row; Mobile: 2 columns with 5th centered
+                wrapper.className = 'w-[calc(50%-0.5rem)] sm:w-[calc(33.333%-1rem)] max-w-[260px] flex flex-col';
+
+                wrapper.innerHTML = `
+                    <div class="gallery-mat flex-1 flex flex-col">
+                        <span class="gallery-corner tl"></span>
+                        <span class="gallery-corner tr"></span>
+                        <span class="gallery-corner bl"></span>
+                        <span class="gallery-corner br"></span>
+                        <div class="gallery-mat-inner aspect-[4/5] w-full cursor-pointer group flex items-center justify-center" data-photo-idx="${photoIndex}">
+                            <img src="${item.src || ''}" alt="${item.caption}" class="${item.src ? '' : 'hidden'} w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                            <div class="${item.src ? 'hidden' : ''} w-full h-full flex flex-col items-center justify-center p-3 text-center placeholder-box">
+                                <div class="w-10 h-10 rounded-full bg-white/85 border border-gold/65 flex items-center justify-center text-gold-dark mb-2">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-[10px] uppercase tracking-[0.12em] text-rose-deep font-medium">Add Photo</span>
+                            </div>
+                        </div>
+                        <p class="font-serif italic text-sm sm:text-base text-rosewood text-center mt-2.5 mb-0.5">${item.caption}</p>
+                        <input type="file" accept="image/*" class="hidden gallery-file-input" aria-label="Upload photo for ${item.caption}" />
+                    </div>
+                `;
+
+                const frameInner = wrapper.querySelector('.gallery-mat-inner');
+                const imgEl = wrapper.querySelector('img');
+                const placeholderEl = wrapper.querySelector('.placeholder-box');
+                const fileInput = wrapper.querySelector('.gallery-file-input');
+
+                frameInner.addEventListener('click', () => {
+                    if (loadedPhotos[photoIndex].src) {
+                        openLightbox(photoIndex);
+                    } else {
+                        fileInput.click();
+                    }
+                });
+
+                fileInput.addEventListener('change', (e) => {
+                    const file = e.target.files && e.target.files[0];
+                    if (!file) return;
+                    const reader = new FileReader();
+                    reader.onload = (ev) => {
+                        loadedPhotos[photoIndex].src = ev.target.result;
+                        imgEl.src = ev.target.result;
+                        imgEl.classList.remove('hidden');
+                        placeholderEl.classList.add('hidden');
+                    };
+                    reader.readAsDataURL(file);
+                });
+
+                galleryGrid.appendChild(wrapper);
+            });
+
+            /* ---------------------------------------------------------
+               6. ONE-TAP PRE-FILLED SMS RSVP LOGIC
+               --------------------------------------------------------- */
+            const rsvpForm = document.getElementById('rsvp-form');
+            const countInput = document.getElementById('rsvp-count');
+            const countDec = document.getElementById('count-dec');
+            const countInc = document.getElementById('count-inc');
+            const namesInput = document.getElementById('rsvp-names');
+            const smsPreview = document.getElementById('sms-preview-text');
+            const rsvpError = document.getElementById('rsvp-error');
+            const rsvpConfirm = document.getElementById('rsvp-confirm-note');
+
+            function getAttendeeCount() {
+                let val = parseInt(countInput.value, 10);
+                if (isNaN(val) || val < 1) val = 1;
+                if (val > 20) val = 20;
+                return val;
+            }
+
+            function buildSmsMessage() {
+                const count = getAttendeeCount();
+                const names = namesInput.value.trim();
+                const displayNames = names || '(name of attendees)';
+                return `I'm attending Chona's birthday on January 2, 2026, we are ${count} - ${displayNames}`;
+            }
+
+            function updateSmsPreview() {
+                smsPreview.textContent = buildSmsMessage();
+            }
+
+            countDec.addEventListener('click', () => {
+                countInput.value = Math.max(1, getAttendeeCount() - 1);
+                updateSmsPreview();
+            });
+            countInc.addEventListener('click', () => {
+                countInput.value = Math.min(20, getAttendeeCount() + 1);
+                updateSmsPreview();
+            });
+            countInput.addEventListener('input', updateSmsPreview);
+            namesInput.addEventListener('input', () => {
+                if (namesInput.value.trim()) rsvpError.classList.add('hidden');
+                updateSmsPreview();
+            });
+
+            function isAppleDevice() {
+                const ua = navigator.userAgent || '';
+                return /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) || (/Macintosh/.test(ua) && /Safari/.test(ua) && !/Chrome/.test(ua));
+            }
+
+            rsvpForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const names = namesInput.value.trim();
+                if (!names) {
+                    rsvpError.classList.remove('hidden');
+                    rsvpConfirm.classList.add('hidden');
+                    namesInput.focus();
+                    return;
+                }
+
+                rsvpError.classList.add('hidden');
+                const message = buildSmsMessage();
+                const separator = isAppleDevice() ? '&' : '?';
+                const smsUri = `sms:${RSVP_MOBILE}${separator}body=${encodeURIComponent(message)}`;
+
+                rsvpConfirm.classList.remove('hidden');
+                window.location.href = smsUri;
+            });
+
+            updateSmsPreview();
+        });
+    </script>
+</body>
+</html>
