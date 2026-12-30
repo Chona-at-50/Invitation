@@ -804,20 +804,21 @@
     <script>
         /* =========================================================
            EASY PHOTO CONFIGURATION
-           Paste your 6 real image URLs or local filenames right here:
+           Relative paths point to the "photos" subfolder right next
+           to index.html (exact uppercase/lowercase matters on GitHub Pages):
            - main: primary portrait inside the tall arch frame
            - gallery: 5 bordered gallery photos with sweet captions
            If left empty (""), guests/you can tap a frame to preview
            a photo locally via FileReader.
            ========================================================= */
         const PHOTOS = {
-            main: "/Users/lstnthn/Documents/Chona/photos/4.jpg",
+            main: "photos/4.jpg",
             gallery: [
-                { src: "/Users/lstnthn/Documents/Chona/photos/1.jpg", caption: "A Caring Heart" },
-                { src: "/Users/lstnthn/Documents/Chona/photos/2.jpg", caption: "Radiant Smile" },
-                { src: "/Users/lstnthn/Documents/Chona/photos/3.jpg", caption: "Gentle Grace" },
-                { src: "/Users/lstnthn/Documents/Chona/photos/5.jpg", caption: "Treasured Days" },
-                { src: "/Users/lstnthn/Documents/Chona/photos/6.jpg", caption: "Fabulous at 50" }
+                { src: "photos/1.jpg", caption: "A Caring Heart" },
+                { src: "photos/2.jpg", caption: "Radiant Smile" },
+                { src: "photos/3.jpg", caption: "Gentle Grace" },
+                { src: "photos/5.jpg", caption: "Treasured Days" },
+                { src: "photos/6.jpg", caption: "Fabulous at 50" }
             ]
         };
 
